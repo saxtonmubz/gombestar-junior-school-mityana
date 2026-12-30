@@ -1,0 +1,119 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gombe Star Junior School - mityana, kayunga-kigoogwa</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#fff8e1;color:#333}
+header{background:#1a5c2a;color:white;text-align:center;padding:25px 15px}
+header h1{margin:0;font-size:28px}
+header p{margin:5px 0}
+.hero{background:#ffcc00;text-align:center;padding:20px 15px}
+.hero h2{margin:0;color:#1a5c2a}
+section{padding:20px 15px;max-width:700px;margin:auto}
+.card{background:white;border-radius:12px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,0.1);margin-bottom:15px}
+h2{color:#1a5c2a}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;font-size:16px;box-sizing:border-box}
+button{background:#1a5c2a;color:white;border:none;padding:14px;width:100%;font-size:18px;border-radius:10px;font-weight:bold}
+button:active{background:#0f3d1a}
+footer{background:#1a5c2a;color:white;text-align:center;padding:15px;font-size:14px}
+label{font-weight:bold;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>⭐ GOMBE STAR JUNIOR SCHOOL ⭐</h1>
+<p>mityana, kayunga-kigoogwa</p>
+<p>Together We Shine</p>
+</header>
+
+<div class="hero">
+<h2>Welcome to Gombe Star!</h2>
+<p>A friendly school where children learn, play and shine.</p>
+<p><b>From Baby Class to P.7</b></p>
+</div>
+
+<section>
+<div class="card">
+<h2>About Our School</h2>
+<p>We are a private primary school in mityana town, kayunga-kigoogwa. We teach English, Maths, Science, SST, Luganda and Religious Education among other subjects. </p>
+<p>✅ Caring teachers<br>✅ friendly learning environment<br>✅ Games & Sports<br>✅ Good discipline</p>
+</div>
+
+<div class="card">
+<h2>📚 Classes & Fees</h2>
+<p><b>Baby - middle Class:</b> 220,000/= per term<br>
+<b>Top class:</b>240,000/=per term<br>
+<b>P.1 - P.3:</b> 270,000/= per term<br>
+<b>P.4 - P.7:</b> 290,000/= per term</p>
+<b>BoardingSection:</b> 480,000/= per term <br>
+<p>Call us for Day / Boarding details.</p>
+</div>
+
+<div class="card" style="border:2px solid #1a5c2a">
+<h2>📝 ADMISSION FORM - Apply Now</h2>
+<p>Parent, fill this form to admit your child.</p>
+
+<form name="admission" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="admission">
+<p style="display:none"><label>Don't fill: <input name="bot-field"></label></p>
+
+<label>Child's Full Name *</label>
+<input type="text" name="child_name" placeholder="e.g. Mubiru AbdulBasit" required>
+
+<label>Child's Age *</label>
+<input type="number" name="child_age" placeholder="e.g. 7" required>
+
+<label>Child's Gender *</label>
+<select name="child_gender" required>
+<option value="">Select Gender</option>
+<option>Girl</option>
+<option>Boy</option>
+</select>
+
+<label>Class Applying For *</label>
+<select name="class_applying" required>
+<option value="">Select Class</option>
+<option>Baby Class</option>
+<option>Middle Class</option>
+<option>Top Class</option>
+<option>P.1</option>
+<option>P.2</option>
+<option>P.3</option>
+<option>P.4</option>
+<option>P.5</option>
+<option>P.6</option>
+<option>P.7</option>
+</select>
+
+<label>Parent / Guardian Name *</label>
+<input type="text" name="parent_name" placeholder="Your full name" required>
+
+<label>Parent Phone Number *</label>
+<input type="tel" name="parent_phone" placeholder="e.g. 0700 123 456" required>
+
+<label>Village / Where You Stay</label>
+<input type="text" name="village" placeholder="e.g. Gombe Town">
+
+<label>Anything We Should Know?</label>
+<textarea name="message" rows="3" placeholder="e.g. Child has allergy, etc."></textarea>
+
+<button type="submit">SEND ADMISSION REQUEST ⭐</button>
+<p style="text-align:center;font-size:13px;color:#666">After you send, the school will call you.</p>
+</form>
+</div>
+
+<div class="card">
+<h2>📞 Contact Us</h2>
+<p><b>Location:</b> kayunga-kigoogwa, mityana District<br>
+<b>Phone:</b> 0741080311, 0752001741<br>
+<b>Director:</b> Visit school office Mon - Fri</p>
+</div>
+</section>
+
+<footer>
+© 2026 Gombe Star Junior School - mityana, kayunga-kigoogwa<br>
+Made with ❤️ by Abdulbasit
+</footer>
